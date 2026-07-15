@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อันดับ J-pop ยอดนิยม - หน้า 2</title>
+    <style>
+        /* จัดการพื้นหลังโทนดำเหมือนหน้าแรก */
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #121212;
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* กล่องเนื้อหาโทนดำ ขอบสีแดง */
+        .container {
+            background-color: rgba(20, 20, 20, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 850px;
+            width: 100%;
+            border: 2px solid #ff4757;
+            box-shadow: 0 0 20px rgba(255, 71, 87, 0.2);
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* หัวข้อสีเหลือง */
+        h2 {
+            color: #ffde59;
+            margin-top: 0;
+        }
+
+        /* ตารางสไตล์ แดง-ดำ-เหลือง */
+        .jpop-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        /* หัวตารางสีแดงอิมพีเรียล */
+        .jpop-table th {
+            background-color: #ff4757;
+            color: #ffffff;
+            padding: 12px;
+            font-weight: bold;
+            border: 1px solid #333;
+        }
+
+        .jpop-table td {
+            padding: 12px;
+            border: 1px solid #333;
+            background-color: rgba(255, 255, 255, 0.03);
+            vertical-align: middle;
+        }
+
+        /* แถวสลับสีในตาราง */
+        .jpop-table tr:nth-child(even) td {
+            background-color: rgba(255, 255, 255, 0.07);
+        }
+
+        /* ไฮไลต์ชื่อวงสีเหลือง */
+        .jpop-table td strong {
+            color: #ffde59;
+        }
+
+        /* ขอบรูปภาพสีเหลือง */
+        .artist-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid #ffde59;
+        }
+
+        /* ปุ่ม YouTube สีแดงสด */
+        .yt-link {
+            display: inline-block;
+            background-color: #ff0000;
+            color: white;
+            text-decoration: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .yt-link:hover {
+            background-color: #ffde59;
+            color: #121212;
+            transform: scale(1.05);
+        }
+
+        /* ปุ่มย้อนกลับสีแดง */
+        .btn-prev {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 4px 10px rgba(255, 71, 87, 0.4);
+        }
+
+        .btn-prev:hover {
+            background-color: #ffde59;
+            color: #121212;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>ผู้จัดทำนายนนทวัฒน์ สิงห์ขา</h2>
+        <hr style="border-color: #ff4757;">
+
+        <h3 style="color: #ffde59; margin-top: 20px;">5 วง J-POP ที่มีผู้ติดตามและได้รับความนิยมสูงสุด</h3>
+
+        <table class="jpop-table">
+            <thead>
+                <tr>
+                    <th>อันดับ</th>
+                    <th>ภาพประกอบ</th>
+                    <th>ชื่อวง / ศิลปิน</th>
+                    <th>ยอดผู้ติดตามโดยประมาณ</th>
+                    <th>ผลงานเด่น / ลิงก์ YouTube</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=150" class="artist-img" alt="YOASOBI"></td>
+                    <td><strong>YOASOBI</strong></td>
+                    <td>6.5+ ล้านคน</td>
+                    <td><a href="https://www.youtube.com/@Ayase_YOASOBI" target="_blank" class="yt-link">▶ ชมช่อง YouTube</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=150" class="artist-img" alt="ONE OK ROCK"></td>
+                    <td><strong>ONE OK ROCK</strong></td>
+                    <td>4.3+ ล้านคน</td>
+                    <td><a href="https://www.youtube.com/@ONEOKROCKofficial" target="_blank" class="yt-link">▶ ชมช่อง YouTube</a></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=150" class="artist-img" alt="Kenshi Yonezu"></td>
+                    <td><strong>Kenshi Yonezu</strong></td>
+                    <td>7.1+ ล้านคน</td>
+                    <td><a href="https://www.youtube.com/@KenshiYonezu" target="_blank" class="yt-link">▶ ชมช่อง YouTube</a></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=150" class="artist-img" alt="BABYMETAL"></td>
+                    <td><strong>BABYMETAL</strong></td>
+                    <td>2.9+ ล้านคน</td>
+                    <td><a href="https://www.youtube.com/@BABYMETAL" target="_blank" class="yt-link">▶ ชมช่อง YouTube</a></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=150" class="artist-img" alt="Fujii Kaze"></td>
+                    <td><strong>Fujii Kaze</strong></td>
+                    <td>4.5+ ล้านคน</td>
+                    <td><a href="https://www.youtube.com/@FujiiKaze" target="_blank" class="yt-link">▶ ชมช่อง YouTube</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr style="border-color: #ff4757;">
+
+        <!-- ลิงก์ย้อนกลับไปหน้า 1 (index1.html) -->
+        <button class="btn-prev" onclick="document.location='index1.html'">⬅ กลับไป หน้า 1</button>
+    </div>
+
+</body>
+</html>

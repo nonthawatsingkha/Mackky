@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประวัติวง J-pop - หน้า 1</title>
+    <style>
+        /* จัดการพื้นหลังโทนดำ-แดง */
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #121212; /* สีดำเข้ม */
+            /* ใส่รูปภาพพื้นหลังแนวโทนดำ-แดง หรือลบออกเพื่อใช้สีพื้นหลังอย่างเดียวได้ครับ */
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* กล่องเนื้อหาโทนดำโปร่งแสง ขอบสีแดง */
+        .container {
+            background-color: rgba(20, 20, 20, 0.9); 
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 700px;
+            width: 100%;
+            border: 2px solid #ff4757; /* ขอบสีแดง */
+            box-shadow: 0 0 20px rgba(255, 71, 87, 0.2);
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        /* หัวข้อสีเหลืองสว่าง */
+        h2 {
+            color: #ffde59; 
+            margin-top: 0;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+        }
+
+        .profile-sec {
+            text-align: left;
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+
+        /* ลิสต์รายการโทนดำ-เหลือง */
+        .jpop-list {
+            text-align: left;
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 20px 20px 20px 40px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #ff4757; /* เส้นขอบข้างสีแดง */
+        }
+
+        .jpop-list li {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        /* เน้นชื่อวงด้วยสีเหลือง */
+        .jpop-list strong, .profile-sec strong {
+            color: #ffde59;
+        }
+
+        /* ปุ่มกดโทนสีแดง */
+        .btn-next {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #ff4757; /* สีแดง */
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(255, 71, 87, 0.4);
+        }
+
+        .btn-next:hover {
+            background-color: #ffde59; /* เปลี่ยนเป็นสีเหลืองตอนชี้ */
+            color: #121212;
+            transform: scale(1.05);
+        }
+
+        .audio-player {
+            margin: 20px 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>ผู้จัดทำนายนนทวัฒน์ สิงห์ขา</h2>
+        <hr style="border-color: #ff4757;">
+
+        <div class="profile-sec">
+            <h3 style="color: #ffde59; text-align: center;">ประวัติวง J-POP ที่น่าสนใจ</h3>
+            <p><strong>ชื่อวง:</strong> YOASOBI</p>
+            <p><strong>แนวเพลง:</strong> J-Pop / J-Rock / Synth-pop</p>
+            <p><strong>ประวัติโดยย่อ:</strong> วงดนตรีดูโอ้สัญชาติญี่ปุ่นระดับปรากฏการณ์ ประกอบด้วย Ayase (โปรดิวเซอร์) และ Ikura (นักร้องนำ) โดดเด่นด้วยการนำ "นิยายมาแต่งเป็นเพลง" สร้างผลงานฮิตระดับโลกมากมายและเป็นที่ยอมรับอย่างกว้างขวางในยุคปัจจุบัน</p>
+        </div>
+
+        <hr style="border-color: #ff4757;">
+
+        <div style="text-align: left;">
+            <h3 style="color: #ffde59; text-align: center; margin-bottom: 10px;">5 วง J-POP ที่ดังและมีอิทธิพลที่สุด</h3>
+            <ol class="jpop-list">
+                <li><strong>YOASOBI</strong> - เจ้าของเพลงฮิตถล่มทลายอย่าง "Idol" และ "Racing into the Night" ที่สร้างสถิติในระดับสากล</li>
+                <li><strong>ARASHI</strong> - วงบอยแบนด์แห่งชาติในตำนานของค่าย Johnny & Associates ที่สร้างยอดขายและสร้างอิมแพคในเอเชียมาอย่างยาวนาน</li>
+                <li><strong>Official HIGE DANDISM</strong> - วงป๊อปร็อกระดับแถวหน้าที่มีเพลงฮิตติดชาร์ตยาวนานที่สุดอย่าง "Pretender" และเพลงประกอบอนิเมะดัง</li>
+                <li><strong>BABYMETAL</strong> - วงที่ผสมผสาน J-pop Idol เข้ากับดนตรี Heavy Metal จนโด่งดังและได้ทัวร์คอนเสิร์ตรอบโลกในสเกลใหญ่</li>
+                <li><strong>ONE OK ROCK</strong> - วงร็อกสายเลือดป๊อปญี่ปุ่นที่ผสมผสานความเป็นอินเตอร์ มีฐานแฟนคลับหนาแน่นทั้งในเอเชียและฝั่งตะวันตก</li>
+            </ol>
+        </div>
+
+        <hr style="border-color: #ff4757;">
+
+        <div class="audio-player">
+            <p style="margin-bottom: 8px; color: #ffde59;">ฟังเพลงประกอบหน้าเว็บ 🎧</p>
+            <audio controls autoplay loop>
+                <source src="your-music-file.mp3" type="audio/mpeg">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นไฟล์เสียง
+            </audio>
+        </div>
+
+        <!-- เปลี่ยนลิงก์ไปหน้า 2 เป็น index2.html -->
+        <button class="btn-next" onclick="document.location='index2.html'">ไปที่ หน้า 2 ➔</button>
+    </div>
+
+</body>
+</html>
